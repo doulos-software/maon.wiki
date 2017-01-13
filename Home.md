@@ -1,4 +1,4 @@
-#מָעוֹן
+#מָעוֹן - maon
 
 God's dwelling places.  Some verses for a broad context:
 - [1Cor 3:10]
