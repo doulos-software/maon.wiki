@@ -1,0 +1,12 @@
+#מָעוֹן
+
+God's dwelling places.  Some verses for a broad context:
+  [1Cor 3:10]
+  [TODO]
+  [TODO]
+  [TODO]
+
+The three main one's:
+- [Tabernacle]
+- [Solomon's Temple]
+- [Ezekiel's Temple]
